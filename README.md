@@ -1,4 +1,4 @@
-\# WordPress com Docker Compose
+# WordPress com Docker Compose
 
 
 
@@ -6,21 +6,21 @@ Site de CV em WordPress, executado com Docker Compose (WordPress + MySQL + PhpMy
 
 
 
-\## Acesso
+## Acesso
 
-\- Porta do WordPress: 80 (http://localhost)
+- Porta do WordPress: 80 (http://localhost)
 
-\- Porta do PhpMyAdmin: 8081 (http://localhost:8081)
+- Porta do PhpMyAdmin: 8081 (http://localhost:8081)
 
-\- Administração: http://localhost/wp-admin
+- Administração: http://localhost/wp-admin
 
-\- Utilizador wp-admin: COLOCA\_AQUI\_O\_TEU\_UTILIZADOR
+- Utilizador wp-admin: admin
 
-\- Password wp-admin: COLOCA\_AQUI\_A\_TUA\_PASSWORD
+- Password wp-admin: AQCWj2Y^yH7#eztx6i
 
 
 
-\## Como executar
+## Como executar
 
 1\. Criar um ficheiro .env com as variáveis MYSQL\_ROOT\_PASSWORD, MYSQL\_USER e MYSQL\_PASSWORD
 
