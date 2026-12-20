@@ -4,6 +4,7 @@
 
 Site de CV em WordPress, executado com Docker Compose (WordPress + MySQL + PhpMyAdmin).
 
+http://localhost/laura-curriculum-vitae/
 
 
 ## Acesso
